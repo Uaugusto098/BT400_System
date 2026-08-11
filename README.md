@@ -52,15 +52,7 @@ Interface Flet (logs e monitoramento)
 - `flet`
 
 
-## Estrutura
 
-```
-BT400_System/
-├── firmware/           # Sketch Arduino (C++)
-├── src/                # Servidor UDP, cliente OSC e interface Flet
-├── requirements.txt
-└── README.md
-```
 
 
 
