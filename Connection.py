@@ -95,10 +95,10 @@ def main(page: ft.Page):
     page.window.maximizable=False
 
     icon_arduino = ft.Image(
-        src="arduino_icon.png"
+        src="Images/arduino_icon.png"
     )
     icon_plexus = ft.Image(
-        src="plexus.png"
+        src="Images/plexus.png"
     )
     content_icon = ft.Container(
 
