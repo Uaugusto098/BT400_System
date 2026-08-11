@@ -36,7 +36,7 @@ Interface Flet (logs e monitoramento)
 | Rede | UDP · OSC |
 | Backend | Python 3.10+ |
 | Interface | Flet |
-| Infraestrutura | Roteador BT4000 Intelbras |
+| Infraestrutura |  BT4000 Intelbras |
 
 ## Dependências
 
