@@ -1,15 +1,15 @@
 #include <WiFiS3.h>
 #include <WiFiUdp.h>
-//Variáveis para conectar ao wifi( id e senha)
+
 char ssid[] = "PLEXUSUX";
 char pass[] = "Supermax77";
 
 
 IPAddress pcIP(192, 168, 15, 3);
-const unsigned int pcPort = 8000;   // porta onde o Python escuta (NAO e a do MadMapper)
-const unsigned int portaLocalUdp = 8888;  // porta local do Arduino (qualquer valor pode ser colocado na porta)
+const unsigned int pcPort = 8000;   // porta onde o Python escuta 
+const unsigned int portaLocalUdp = 8888;  // porta local do Arduino 
 
-//Botões e variáveis para estabilizar o rebounce do dispositivo
+
 const int NUM_BOTOES = 1;
 const int pinos[NUM_BOTOES]        = { 8 };
 const char* mensagens[NUM_BOTOES]  = { "1" };   // texto enviado por UDP
@@ -67,7 +67,7 @@ void setup() {
 
 
   conectarWiFi();
-  Udp.begin(portaLocalUdp);   // ESSENCIAL: inicializa o socket UDP para poder enviar
+  Udp.begin(portaLocalUdp);   //  inicializa o socket UDP para poder enviar
 }
 
 void loop() {
@@ -88,7 +88,7 @@ void loop() {
     if (millis() - tMudou[i] > ESTAVEL_MS) {
       if (leitura != estadoConfirmado[i]) {
         estadoConfirmado[i] = leitura;
-        // LOW = acionado. Manda o texto UDP apenas na borda de acionamento.
+        // LOW = acionado. Manda o texto UDP
         if (estadoConfirmado[i] == LOW) {
           enviarUDP(mensagens[i]);
         }
